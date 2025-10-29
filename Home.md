@@ -5,8 +5,8 @@
 - [Examples](./Examples)
 - [FAQ](./FAQ)
 - Modules:
-    - [Backlight/Slider](./Module:-Backlight-Slider)
-    - [Backlight](./Module:-Backlight)
+## [Backlight/Slider](./Module:-Backlight-Slider)
+## [Backlight](./Module:-Backlight)
     - [Battery](./Module:-Battery)
     - [Bluetooth](./Module:-Bluetooth)
     - [CPU](./Module:-CPU)
