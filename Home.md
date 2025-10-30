@@ -1,8 +1,8 @@
 ## XDG Base Directories for Themes
 
-###### XDG_CONFIG_HOME   `$HOME/.config`
-###### XDG_CACHE_HOME    `$HOME/.cache`
-###### XDG_DATA_HOME     `$HOME/.local/share`
+* XDG_CONFIG_HOME   `$HOME/.config`
+* XDG_CACHE_HOME    `$HOME/.cache`
+* XDG_DATA_HOME     `$HOME/.local/share`
 
 | Theme Elements        | User Based                              | Systemwide                |
 |-----                  |-----                                    |-----                      |
@@ -14,7 +14,7 @@
 |Icons                  |`~/.local/share/icons`                   |`~/.icons`                 |
 |Mouse Cursor           |`~/.local/share/icons`                   |`~/.icons`                 |
 |Fonts                  |`~/.local/share/fonts`                   |                           |
-|qterminal Colorscheme  |`~/.config/qterminal.org/color-schemes/` |                           |
+|qterminal Color Scheme  |`~/.config/qterminal.org/color-schemes/` |                           |
 
 (1) Kvantum Manager> Install/Update Theme
 
