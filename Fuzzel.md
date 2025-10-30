@@ -1,9 +1,9 @@
 # Grim & Slurp Configuration
 
-Super + s fuzzel menu
-PrintSysScreen grim notify-send "Screenshot Saved" "~/Pictures/Screenshots"
-	https://github.com/emersion/grim/issues/29
-  https://www.mankier.com/1/grim#-g
+Super + s fuzzel menu\
+PrintSysScreen grim notify-send "Screenshot Saved" "~/Pictures/Screenshots"\
+https://github.com/emersion/grim/issues/29\
+https://www.mankier.com/1/grim#-g
 ```
 #!/bin/bash
 
