@@ -1,4 +1,4 @@
-## XDG Base Directories for Themes
+## [XDG Base Directories for Themes](https://wiki.archlinux.org/title/XDG_Base_Directory)
 
 | XDG_CONFIG_HOME |XDG_CACHE_HOME     | XDG_DATA_HOME       |
 |-----            |-----              |-----                |
