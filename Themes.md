@@ -1,9 +1,10 @@
 ## [XDG Base Directories for Themes](https://wiki.archlinux.org/title/XDG_Base_Directory)
 
-| XDG_CONFIG_HOME |XDG_CACHE_HOME     | XDG_DATA_HOME       |
-|-----            |-----              |-----                |
-|`$HOME/.config`  |`$HOME/.cache`     |`$HOME/.local/share` |
+| XDG_CONFIG_HOME |XDG_CACHE_HOME     |XDG_DATA_HOME        | XDG_Fonts              |
+|-----            |-----              |-----                |-----                   |
+|`$HOME/.config`  |`$HOME/.cache`     |`$HOME/.local/share` |`~/.local/share/fonts/` |
 
+## Directories for Linux Theme Elements 
 | Theme Elements        | User Based                              | Systemwide                |
 |-----                  |-----                                    |-----                      |
 |GTK Themes             |`~/.local/share/themes`                  |`/usr/share/themes`        |
@@ -16,7 +17,7 @@
 |Fonts                  |`~/.local/share/fonts`                   |                           |
 |qterminal Color Scheme  |`~/.config/qterminal.org/color-schemes/` |                           |
 
-(1) Kvantum Manager> Install/Update Theme
+* Kvantum Manager> Install/Update Theme
 
 
 ## [Uniform look for Qt and GTK applications](https://wiki.archlinux.org/title/Uniform_look_for_Qt_and_GTK_applications)
