@@ -1,38 +1,32 @@
-[ Language & Fonts ]
+* XDG Base Directories for Fonts, without installing font system wide `~/.local/share/fonts/`
 
-###### Drop any custom fonts (.ttf/.otf) here, without installing font system wide
-	~/.local/share/fonts/
+* To find the name of any font\
+```fc-list | grep -i <query>```
 
-###### Search proper name of a font
-	fc-list | grep -i <query>
+* Setting up fonts and glyphs 2 ways
+  1. Preffered fonts + Font Awesome
+  2. Preffered fonts + Nerd Fonts Symbols\
+`ttf-nerd-fonts-symbols ttf-nerd-fonts-symbols-common ttf-nerd-fonts-symbols-mono`\
+_Do not install any Nerd Fonts except for Symbols\
+Use Fontconfig to specify priorities and fallbacks_
 
-###### Setting up fonts and glyphs 2 ways
-		1. Preffered fonts + Font Awesome
-		2. Preffered fonts + nerd fonts Symbols (ttf-nerd-fonts-symbols, ttf-nerd-fonts-symbols-common, ttf-nerd-fonts-symbols-mono)
-Do not install any Nerd Fonts except for Symbols
-Use Fontconfig to specify priorities and fallbacks
+* Important System Fonts with All 3 categories _Sans, Serif & Monospace_ present
+```gnu-free-fonts noto-fonts ttf-bitstream-vera ttf-dejavu ttf-droid ttf-liberation```
 
-###### Important System Fonts with All 3 categories (sans, setif & monospace) present
-	gnu-free-fonts noto-fonts ttf-bitstream-vera ttf-dejavu ttf-droid ttf-liberation
+* Additional Preferred Fonts\
+```ttf-ibm-plex adobe-source-serif-fonts adobe-source-sans-fonts adobe-source-code-pro-fonts ttf-cascadia-code ttf-fira-sans ttf-fira-code ttf-ubuntu-font-family ttf-fantasque-sans-mono ttf-jetbrains-mono```
 
-###### Additional Preferred Fonts
-	ttf-ibm-plex adobe-source-serif-fonts adobe-source-sans-fonts adobe-source-code-pro-fonts ttf-cascadia-code ttf-fira-sans ttf-fira-code ttf-ubuntu-font-family ttf-fantasque-sans-mono ttf-jetbrains-mono 
-	
-###### Fonts With Serif Category
-	GNU Freefont, Noto, Bitstream Vera, DejaVu, Droid, Liberation, IBM Plex, Source
+* Fonts With Serif Category\
+```GNU Freefont, Noto, Bitstream Vera, DejaVu, Droid, Liberation, IBM Plex, Source```
 
-###### Nerd font Glyphs
-	ttf-nerd-fonts-symbols ttf-nerd-fonts-symbols-common ttf-nerd-fonts-symbols-mono
+* Nerd font Glyphs\
+```ttf-nerd-fonts-symbols ttf-nerd-fonts-symbols-common ttf-nerd-fonts-symbols-mono```
 
-###### Further Study
-	# https://wiki.archlinux.org/title/Fonts
-	# https://wiki.archlinux.org/title/Metric-compatible_fonts
-	# https://www.youtube.com/watch?v=1RtLyPzbttA
 
-###### Available OTF packages (Since OTF>TTF)
-	otf-cascadia-code otf-fantasque-sans-mono otf-fira-sans otf-fira-mono otf-font-awesome otf-intel-one-mono otf-hermit otf-libertinus otf-montserrat otf-overpas otf-intel-one-mono otf-overpass
-
-	
+* Available OTF packages (Since OTF>TTF)
+```
+otf-cascadia-code otf-fantasque-sans-mono otf-fira-sans otf-fira-mono otf-font-awesome otf-intel-one-mono otf-hermit otf-libertinus otf-montserrat otf-overpas otf-intel-one-mono otf-overpass
+```
 
 |Fonts|pkgname|Details|
 |-----|-----|-----|
@@ -62,3 +56,8 @@ Use Fontconfig to specify priorities and fallbacks
 |Roboto             |ttf-roboto                 |The Android default. Other categories- Flex, Slab, Serif, Condensed & Mono (ttf-roboto-mono)|  
 |Selawik            |aur:ttf-selawik            |A fallback to Segoe UI. github.com/microsoft/Selawik/|
 |Tahoma             |aur:ttf-tahoma             |Open source wine replacement. Created for Windows applications compatibility|
+
+* Further Study
+  1. https://wiki.archlinux.org/title/Fonts
+  2. https://wiki.archlinux.org/title/Metric-compatible_fonts
+  3. https://www.youtube.com/watch?v=1RtLyPzbttA
