@@ -22,30 +22,19 @@
 
 ## [Uniform look for Qt and GTK applications](https://wiki.archlinux.org/title/Uniform_look_for_Qt_and_GTK_applications)
 
-With SSD, TitleBar in Browsers
-Firefox, Right-click TitleBar -> Customize Toolbar -> CHECK "Title Bar" at the bottom left Corner
-Brave, Settings> Appearance> CHECK Use system title bar and borders
+* Enable CSD Buttons> gsettings set org.gnome.desktop.wm.preferences button-layout ":minimize,maximize,close"
 
-Title Bar for non-decorations apps (swayimg/imv)
-https://www.reddit.com/r/labwc/comments/18kjrpt/some_questions_about_labwc/
+* [Title Bar for non-decorations apps e.g. swayimg/imv](https://www.reddit.com/r/labwc/comments/18kjrpt/some_questions_about_labwc/)
 
+* Activating SSD (TitleBar) in Browsers
+1. Firefox: Right-click _menu/tab-bar_>_Customize Toolbar_>Check _Title Bar_ located at the bottom left Corner
+2. Brave: _hamburger-menu_>_Settings_>_Appearance_>_Use system title bar and borders_
 
-Enable CSD Buttons> gsettings set org.gnome.desktop.wm.preferences button-layout ":minimize,maximize,close"
+* Activating GTK theme design buttons
+1. Firefox: Type in the address bar `about:config`, and press enter to see the options there. Then, type `widget.gtk.non-native-titlebar-buttons.enabled` and switch it to `false`.[??](https://www.reddit.com/r/gnome/comments/1e4i5ol/firefox_native_gtk_control_buttons_with_custom/)
+2. Brave: Use Settings> Appearance> GTK Theme
 
-Activate GTK theme design buttons
-Firefox, Type in the address bar about:config, and press enter to see the options there. Then, type widget.gtk.non-native-titlebar-buttons.enabled and switch it to false.
-https://www.reddit.com/r/gnome/comments/1e4i5ol/firefox_native_gtk_control_buttons_with_custom/
-For Brave, Use Settings> Appearance> GTK Theme
-
-Extreme: How to change window titlebar's buttons (minimise, maximise , close) appearance within gtk3 theme?
-Hi,
-
-On GNOME Shell, window titlebar's buttons are themed by GTK CSSs.
-
-For example, you can change the size and colors of the window control buttons by pasting the following code into `gtk-3.0/gtk.css` and `gtk-3.0/gtk-dark.css`:
-
-https://github.com/lassekongo83/adw-gtk3
-
+*  How to [change window titlebar's buttons](https://github.com/nana-4/materia-theme/issues/370) (minimise, maximise , close) appearance within gtk3 theme? On GNOME Shell, window titlebar's buttons are themed by GTK CSSs. For example, you can change the size and colors of the window control buttons by pasting the following code into `gtk-3.0/gtk.css` and `gtk-3.0/gtk-dark.css`:
 
 ```
 button.titlebutton {
@@ -76,4 +65,4 @@ button.titlebutton.minimize:hover {
 ```
 Alternatively, you can paste the code into ~/.config/gtk-3.0/gtk.css to override the style of all the themes.
 
-https://github.com/nana-4/materia-theme/issues/370
+* https://github.com/lassekongo83/adw-gtk3
