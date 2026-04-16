@@ -1,3 +1,5 @@
+The following article was written for Monka 3072 Pro V2 keyboard in mind. The keyboard has a main MCU HFD80CP100 which appears to be based on/clone of SONIX SN32F299 and uses `05ac:024f Apple, Inc. Aluminium Keyboard (ANSI)` driver on linux. The  best way to resolve the issues I faced was using hid-apple-patched-dkms driver. Keyd remapper can help solve it as well but deactivates bootloader (requires more investigation). 
+
 
 # [hid-apple-patched](https://github.com/free5lot/hid-apple-patched)
 A patched version of hid-apple allows GNU/Linux user to swap the FN and left Control keys and some other mapping tweaks on Macbook Pro, external Apple keyboards and probably other Apple devices. Available at AUR as dkms [pkg](https://aur.archlinux.org/packages/hid-apple-patched-dkms-git)
@@ -150,3 +152,8 @@ volumedown = f11
 volumeup = f12
 ```
 
+References
+- [Keyd manpage](https://man.archlinux.org/man/extra/keyd/keyd.1.en)
+- [Linux Keyboard Configuration with Keyd
+](https://www.karimarttila.fi/keyboard/2023/11/16/linux-keyboard-configuration-with-keyd.html)
+- https://cgit.freedesktop.org/xorg/proto/x11proto/tree/XF86keysym.h
