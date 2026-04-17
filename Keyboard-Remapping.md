@@ -156,4 +156,5 @@ References
 - [Keyd manpage](https://man.archlinux.org/man/extra/keyd/keyd.1.en)
 - [Linux Keyboard Configuration with Keyd
 ](https://www.karimarttila.fi/keyboard/2023/11/16/linux-keyboard-configuration-with-keyd.html)
+- [XF86 keyboard symbols](https://wiki.linuxquestions.org/wiki/XF86_keyboard_symbols)
 - https://cgit.freedesktop.org/xorg/proto/x11proto/tree/XF86keysym.h
