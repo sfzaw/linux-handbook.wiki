@@ -61,3 +61,4 @@ otf-cascadia-code otf-fantasque-sans-mono otf-fira-sans otf-fira-mono otf-font-a
   1. https://wiki.archlinux.org/title/Fonts
   2. https://wiki.archlinux.org/title/Metric-compatible_fonts
   3. https://www.youtube.com/watch?v=1RtLyPzbttA
+  4. https://github.com/ahmubashshir/dotfiles/tree/master/base/dot-config/fontconfig
